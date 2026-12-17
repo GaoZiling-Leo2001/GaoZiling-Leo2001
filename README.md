@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi there 👋 I'm 高子陵 Leo
+
+![Visitor Count](https://getloli.com)
 
 <!--
 **GaoZiling-Leo2001/GaoZiling-Leo2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
